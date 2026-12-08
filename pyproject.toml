@@ -48,3 +48,8 @@ select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
 python_version = "3.11"
 strict = true
 files = ["src", "tests", "scripts"]
+
+[tool.uv]
+# uv resolves only releases at least 7 days old (renovate-config: Release Age And Vulnerability
+# Fixes). The lock records it as exclude-newer-span, so every `uv lock` applies the same window.
+exclude-newer = "7 days"
