@@ -52,4 +52,9 @@ files = ["src", "tests", "scripts"]
 [tool.uv]
 # uv resolves only releases at least 7 days old (renovate-config: Release Age And Vulnerability
 # Fixes). The lock records it as exclude-newer-span, so every `uv lock` applies the same window.
+# A vulnerability fix younger than that fails Renovate's lockfile update. Let it through by name, with
+# any dependency released alongside it, run `uv lock --upgrade-package <pkg>`, and remove the entry and
+# run `uv lock` again once the release is 7 days old (renovate-config: Release Age And Vulnerability
+# Fixes):
+#   exclude-newer-package = { <pkg> = false }
 exclude-newer = "7 days"
