@@ -52,4 +52,9 @@ files = ["src", "tests", "scripts"]
 [tool.uv]
 # uv resolves only releases at least 7 days old (renovate-config: Release Age And Vulnerability
 # Fixes). The lock records it as exclude-newer-span, so every `uv lock` applies the same window.
+# A vulnerability fix younger than that fails Renovate's lockfile update. renovate-relock.yml lets it
+# through on Renovate's pull request: it adds the fixed packages, with any released alongside them,
+# to one inline table, exclude-newer-package = { <pkg> = "<time>" }, and removes each name again on a
+# Renovate pull request once its time is 7 days old (renovate-config: Release Age And Vulnerability
+# Fixes). A second exclude-newer-package line is a TOML error.
 exclude-newer = "7 days"
