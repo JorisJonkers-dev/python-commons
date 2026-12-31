@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/JorisJonkers-dev/python-commons/compare/v0.1.2...v0.1.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#22](https://github.com/JorisJonkers-dev/python-commons/issues/22)) ([f6f7598](https://github.com/JorisJonkers-dev/python-commons/commit/f6f75988caf02f757cad0ba370e80b779bcf7464))
+
 ## [0.1.2](https://github.com/JorisJonkers-dev/python-commons/compare/v0.1.1...v0.1.2) (2026-11-12)
 
 
